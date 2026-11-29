@@ -1,5 +1,6 @@
 
 using System;
+using System.Diagnostics;
 using UnityEngine;
 
 [DefaultExecutionOrder(100)]
@@ -9,6 +10,8 @@ public class FactoryGameManager : MonoBehaviour
     public PhysicsWorld physicsWorld;
     public BuildManager buildManager;
     public ScoreManager scoreManager;
+    public StageManager stageManager;
+
 
     public ProductSpawner[] spawners;
 
@@ -84,10 +87,21 @@ public class FactoryGameManager : MonoBehaviour
         if (state != FactoryGameState.Running)
             return;
 
+        // 1. 최종 생산 결과 및 점수 계산
         scoreManager.FinishProduction(
             GetSpawnedCount()
         );
 
+        // 2. 클리어한 경우 복구 결과 저장
+        if (IsClear && stageManager != null)
+        {
+            UnityEngine.Debug.Log("클리어 기록 저장 시도");
+            stageManager.SaveClearResult(
+                scoreManager.FinalScore
+            );
+        }
+
+        // 3. 결과 화면 표시
         SetState(FactoryGameState.Result);
     }
 

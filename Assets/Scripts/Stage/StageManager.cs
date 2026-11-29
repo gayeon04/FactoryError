@@ -1,4 +1,5 @@
 
+using System.Diagnostics;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -78,5 +79,23 @@ public class StageManager : MonoBehaviour
         SceneManager.LoadScene(
             SceneManager.GetActiveScene().name
         );
+    }
+
+    public void SaveClearResult(int finalScore)
+    {
+
+        if (stageData == null)
+            return;
+        UnityEngine.Debug.Log("SAVE CLEAR RESULT");
+        FactoryProgress.RecordClear(
+            stageData.stageID,
+            finalScore
+        );
+    }
+
+    public void ReturnToFactoryMap()
+    {
+        UnityEngine.SceneManagement.SceneManager
+            .LoadScene("FactoryMap");
     }
 }

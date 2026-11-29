@@ -3003,7 +3003,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1890529501}
         m_TargetAssemblyTypeName: StageManager, Assembly-CSharp
-        m_MethodName: LoadNextStage
+        m_MethodName: ReturnToFactoryMap
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4058,6 +4058,7 @@ MonoBehaviour:
   physicsWorld: {fileID: 1058393809}
   buildManager: {fileID: 1361180821}
   scoreManager: {fileID: 178413188}
+  stageManager: {fileID: 1890529501}
   spawners:
   - {fileID: 1167097975}
   runDuration: 40

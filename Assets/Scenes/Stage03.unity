@@ -1067,7 +1067,6 @@ MonoBehaviour:
   budgetManager: {fileID: 2072393584}
   collectors:
   - {fileID: 134243503}
-  - {fileID: 0}
   goodProductPoint: 100
   failedProductPenalty: 50
   budgetBonusPoint: 5
@@ -2717,7 +2716,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1890529501}
         m_TargetAssemblyTypeName: StageManager, Assembly-CSharp
-        m_MethodName: LoadNextStage
+        m_MethodName: ReturnToFactoryMap
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3704,6 +3703,7 @@ MonoBehaviour:
   physicsWorld: {fileID: 1058393809}
   buildManager: {fileID: 1361180821}
   scoreManager: {fileID: 178413188}
+  stageManager: {fileID: 1890529501}
   spawners:
   - {fileID: 1167097975}
   runDuration: 40
@@ -6924,7 +6924,7 @@ MonoBehaviour:
   gridSize: 0.5
   rotationStep: 15
   collectors:
-  - {fileID: 0}
+  - {fileID: 134243503}
   buildMin: {x: -8, y: -4}
   buildMax: {x: 8, y: 4}
   canBuild: 1

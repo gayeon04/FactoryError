@@ -32,6 +32,20 @@ public class PhysicsWorld : MonoBehaviour
 
     public int WastedCount { get; private set; }
 
+    [Header("Debug Settings")]
+    public bool captureDebugContacts = false;
+
+    public IReadOnlyList<PhysicsBody> Bodies => bodies;
+    public IReadOnlyList<Magnet> Magnets => magnets;
+
+    private readonly List<PhysicsDebugContact> debugContacts
+        = new List<PhysicsDebugContact>();
+
+    public IReadOnlyList<PhysicsDebugContact> DebugContacts
+        => debugContacts;
+
+    public int CollisionCount { get; private set; }
+
     private void Start()
     {
         foreach (PhysicsBody body in
@@ -105,6 +119,9 @@ public class PhysicsWorld : MonoBehaviour
 
         if (!isSimulating)
             return;
+
+        debugContacts.Clear();
+        CollisionCount = 0;
 
         int steps = Mathf.Max(1, substeps);
         float dt = Time.fixedDeltaTime / steps;
@@ -201,6 +218,21 @@ public class PhysicsWorld : MonoBehaviour
                         collision.normal
                     )
                 );
+
+                CollisionCount++;
+
+                if (captureDebugContacts &&
+                    debugContacts.Count < 1024)
+                {
+                    debugContacts.Add(
+                        new PhysicsDebugContact(
+                            collision.contactPoint,
+                            collision.normal,
+                            collision.penetration,
+                            impactSpeed
+                        )
+                    );
+                }
 
                 if (body.TryGetComponent<Product>(
                     out Product product))
@@ -317,6 +349,9 @@ public class PhysicsWorld : MonoBehaviour
         }
 
         WastedCount = 0;
+
+        debugContacts.Clear();
+        CollisionCount = 0;
 
         // 발사기 내부 기록 초기화
         foreach (PhysicsBox box in boxes)

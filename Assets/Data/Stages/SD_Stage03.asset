@@ -23,3 +23,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 0f58df9b53bd48544be27108e7ef92f0, type: 2}
   - {fileID: 11400000, guid: 7996ce06037848741bf6b2cd51346095, type: 2}
   nextSceneName: Stage04
+  hint: Reduce impact speed to prevent glass damage.

@@ -23,3 +23,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 0f58df9b53bd48544be27108e7ef92f0, type: 2}
   - {fileID: 11400000, guid: be9cf6fcd05983c44b07f54c62914ec4, type: 2}
   nextSceneName: Stage03
+  hint: Magnets attract iron products, but not plastic.

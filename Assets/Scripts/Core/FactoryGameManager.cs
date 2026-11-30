@@ -11,7 +11,8 @@ public class FactoryGameManager : MonoBehaviour
     public BuildManager buildManager;
     public ScoreManager scoreManager;
     public StageManager stageManager;
-
+    [Header("Tutorial")]
+    public TutorialManager tutorialManager;
 
     public ProductSpawner[] spawners;
 
@@ -68,6 +69,7 @@ public class FactoryGameManager : MonoBehaviour
             return;
 
         SetState(FactoryGameState.Running);
+        tutorialManager?.NotifyRunStarted();
     }
 
     public void TogglePause()

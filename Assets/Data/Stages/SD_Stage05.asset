@@ -28,3 +28,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: be9cf6fcd05983c44b07f54c62914ec4, type: 2}
   - {fileID: 11400000, guid: 7996ce06037848741bf6b2cd51346095, type: 2}
   nextSceneName: FactoryMap
+  hint: Combine devices to repair all production lines.

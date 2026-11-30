@@ -26,4 +26,7 @@ public class StageData : ScriptableObject
 
     [Header("Scene Transition")]
     public string nextSceneName;
+
+    [TextArea(2, 4)]
+    public string hint;
 }

@@ -43,6 +43,8 @@ public class BuildManager : MonoBehaviour
     public BudgetManager budgetManager;
 
     public event Action<PlacedDevice> OnDeviceSelected;
+    public event Action<DeviceData> OnToolSelected;
+    public event Action<PlacedDevice> OnDevicePlaced;
 
     public PlacedDevice SelectedDevice =>
         selectedDevice;
@@ -132,6 +134,7 @@ public class BuildManager : MonoBehaviour
 
         CreateGhost();
         UpdateGhost();
+        OnToolSelected?.Invoke(selectedData);
     }
 
     private void CreateGhost()
@@ -348,6 +351,8 @@ public class BuildManager : MonoBehaviour
             selectedData, physicsWorld);
 
         placedDevices.Add(device);
+
+        OnDevicePlaced?.Invoke(device);
 
         UpdateGhost();
     }

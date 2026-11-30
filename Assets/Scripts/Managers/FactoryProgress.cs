@@ -41,7 +41,7 @@ public static class FactoryProgress
         {
             PlayerPrefs.SetInt(ScoreKey(id), score);
         }
-
+        PlayerPrefs.DeleteKey(TutorialKey);
         PlayerPrefs.Save();
     }
 
@@ -92,6 +92,20 @@ public static class FactoryProgress
 
         PlayerPrefs.DeleteKey(ProductKey);
 
+        PlayerPrefs.Save();
+    }
+
+    private const string TutorialKey =
+    "Factory_TutorialCompleted";
+
+    public static bool IsTutorialCompleted()
+    {
+        return PlayerPrefs.GetInt(TutorialKey, 0) == 1;
+    }
+
+    public static void CompleteTutorial()
+    {
+        PlayerPrefs.SetInt(TutorialKey, 1);
         PlayerPrefs.Save();
     }
 }

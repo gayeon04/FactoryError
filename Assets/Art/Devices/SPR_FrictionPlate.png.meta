@@ -1,0 +1,2041 @@
+fileFormatVersion: 2
+guid: de317b66677c5a345a8b9f9a997f65f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6750727458338724815
+    second: SPR_FrictionPlate_0
+  - first:
+      213: 3030648986411034408
+    second: SPR_FrictionPlate_1
+  - first:
+      213: 8928889178265479662
+    second: SPR_FrictionPlate_2
+  - first:
+      213: -3302935332635793477
+    second: SPR_FrictionPlate_3
+  - first:
+      213: -8341989901161760207
+    second: SPR_FrictionPlate_4
+  - first:
+      213: 5327150218461650700
+    second: SPR_FrictionPlate_5
+  - first:
+      213: 3117633493072316216
+    second: SPR_FrictionPlate_6
+  - first:
+      213: 2467581170738341596
+    second: SPR_FrictionPlate_7
+  - first:
+      213: 5815798151158668124
+    second: SPR_FrictionPlate_8
+  - first:
+      213: -1319337618953920178
+    second: SPR_FrictionPlate_9
+  - first:
+      213: -3174269103478812357
+    second: SPR_FrictionPlate_10
+  - first:
+      213: 7862394996445618152
+    second: SPR_FrictionPlate_11
+  - first:
+      213: -2090146245453943694
+    second: SPR_FrictionPlate_12
+  - first:
+      213: -6912357183854856572
+    second: SPR_FrictionPlate_13
+  - first:
+      213: -7829970760031836076
+    second: SPR_FrictionPlate_14
+  - first:
+      213: -7289724068443523314
+    second: SPR_FrictionPlate_15
+  - first:
+      213: -1827453674690046546
+    second: SPR_FrictionPlate_16
+  - first:
+      213: 6881218814861492381
+    second: SPR_FrictionPlate_17
+  - first:
+      213: -490754594777202089
+    second: SPR_FrictionPlate_18
+  - first:
+      213: 1847875410554698146
+    second: SPR_FrictionPlate_19
+  - first:
+      213: 1851430101200884040
+    second: SPR_FrictionPlate_20
+  - first:
+      213: -4953817749600535907
+    second: SPR_FrictionPlate_21
+  - first:
+      213: 7945143169374182393
+    second: SPR_FrictionPlate_22
+  - first:
+      213: -750421925465302413
+    second: SPR_FrictionPlate_23
+  - first:
+      213: -5384668097149401179
+    second: SPR_FrictionPlate_24
+  - first:
+      213: -7040414007299540017
+    second: SPR_FrictionPlate_25
+  - first:
+      213: 8444031313413830932
+    second: SPR_FrictionPlate_26
+  - first:
+      213: 3114473932324182307
+    second: SPR_FrictionPlate_27
+  - first:
+      213: -8802717905605059658
+    second: SPR_FrictionPlate_28
+  - first:
+      213: 8632800117445476585
+    second: SPR_FrictionPlate_29
+  - first:
+      213: 8320943977393122470
+    second: SPR_FrictionPlate_30
+  - first:
+      213: 3768282208751644634
+    second: SPR_FrictionPlate_31
+  - first:
+      213: -3551412413859146493
+    second: SPR_FrictionPlate_32
+  - first:
+      213: 518068877600235880
+    second: SPR_FrictionPlate_33
+  - first:
+      213: 9122668227279486679
+    second: SPR_FrictionPlate_34
+  - first:
+      213: 7260451348180180002
+    second: SPR_FrictionPlate_35
+  - first:
+      213: 7236287916234176795
+    second: SPR_FrictionPlate_36
+  - first:
+      213: -7687117005667315205
+    second: SPR_FrictionPlate_37
+  - first:
+      213: 2075474311858649159
+    second: SPR_FrictionPlate_38
+  - first:
+      213: -4741682302706880241
+    second: SPR_FrictionPlate_39
+  - first:
+      213: 4013983646761605011
+    second: SPR_FrictionPlate_40
+  - first:
+      213: -6778748473943201740
+    second: SPR_FrictionPlate_41
+  - first:
+      213: 5329102543427057790
+    second: SPR_FrictionPlate_42
+  - first:
+      213: -7611735547940999763
+    second: SPR_FrictionPlate_43
+  - first:
+      213: -1380740179050784833
+    second: SPR_FrictionPlate_44
+  - first:
+      213: -4026830035875865069
+    second: SPR_FrictionPlate_45
+  - first:
+      213: 1916364923578074997
+    second: SPR_FrictionPlate_46
+  - first:
+      213: 1712782349602830027
+    second: SPR_FrictionPlate_47
+  - first:
+      213: -5451171069277580018
+    second: SPR_FrictionPlate_48
+  - first:
+      213: 4141865806786292293
+    second: SPR_FrictionPlate_49
+  - first:
+      213: -7715693105553662964
+    second: SPR_FrictionPlate_50
+  - first:
+      213: 7094212426081671851
+    second: SPR_FrictionPlate_51
+  - first:
+      213: -1145646114998902108
+    second: SPR_FrictionPlate_52
+  - first:
+      213: -8631819730831334511
+    second: SPR_FrictionPlate_53
+  - first:
+      213: 2403264953268799309
+    second: SPR_FrictionPlate_54
+  - first:
+      213: 8398090423575087280
+    second: SPR_FrictionPlate_55
+  - first:
+      213: 8225482767893470827
+    second: SPR_FrictionPlate_56
+  - first:
+      213: -3442747956023372712
+    second: SPR_FrictionPlate_57
+  - first:
+      213: 5288710465954851492
+    second: SPR_FrictionPlate_58
+  - first:
+      213: 6604011568067044408
+    second: SPR_FrictionPlate_59
+  - first:
+      213: 1667792385715315802
+    second: SPR_FrictionPlate_60
+  - first:
+      213: -5518069720982496477
+    second: SPR_FrictionPlate_61
+  - first:
+      213: -3502895895905898229
+    second: SPR_FrictionPlate_62
+  - first:
+      213: 6025254375399820031
+    second: SPR_FrictionPlate_63
+  - first:
+      213: -6271786007101925896
+    second: SPR_FrictionPlate_64
+  - first:
+      213: -359346777977164964
+    second: SPR_FrictionPlate_65
+  - first:
+      213: 7925851266394829376
+    second: SPR_FrictionPlate_66
+  - first:
+      213: 7575393200257516912
+    second: SPR_FrictionPlate_67
+  - first:
+      213: -4142945282590911014
+    second: SPR_FrictionPlate_68
+  - first:
+      213: -1917564120392151118
+    second: SPR_FrictionPlate_69
+  - first:
+      213: 688518721278095169
+    second: SPR_FrictionPlate_70
+  - first:
+      213: 8347283747325340773
+    second: SPR_FrictionPlate_71
+  - first:
+      213: -6496981276819305399
+    second: SPR_FrictionPlate_72
+  - first:
+      213: 9117977612949560959
+    second: SPR_FrictionPlate_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 2125
+        height: 698
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134ae3eb4299052a0800000000000000
+      internalID: -6750727458338724815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_1
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 580
+        width: 49
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8276de132370f0a20800000000000000
+      internalID: 3030648986411034408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_2
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 675
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9e75d7669c9eb70800000000000000
+      internalID: 8928889178265479662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_3
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 677
+        width: 69
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7282e80dd9922d0800000000000000
+      internalID: -3302935332635793477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_4
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 576
+        width: 100
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a7b55f16c4b3c80800000000000000
+      internalID: -8341989901161760207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_5
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 650
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f1d8436e6dde940800000000000000
+      internalID: 5327150218461650700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_6
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 626
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8378f6ed42f044b20800000000000000
+      internalID: 3117633493072316216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_7
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 609
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd62d40400c9e3220800000000000000
+      internalID: 2467581170738341596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_8
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 616
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b9f25ea9dd5b050800000000000000
+      internalID: 5815798151158668124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_9
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 592
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41217bfc65c0bde0800000000000000
+      internalID: -1319337618953920178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_10
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 593
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31d5a1811bb2f3d0800000000000000
+      internalID: -3174269103478812357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 578
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef13fea796dc1d60800000000000000
+      internalID: 7862394996445618152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_12
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 575
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ce917501f4ef2e0800000000000000
+      internalID: -2090146245453943694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_13
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 602
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48636b7b3cf5210a0800000000000000
+      internalID: -6912357183854856572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_14
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 584
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4586b96241b565390800000000000000
+      internalID: -7829970760031836076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_15
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 602
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07fec51592b5da90800000000000000
+      internalID: -7289724068443523314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_16
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 592
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea51e9ca09493a6e0800000000000000
+      internalID: -1827453674690046546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_17
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 574
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90cd89cd000f7f50800000000000000
+      internalID: 6881218814861492381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_18
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 578
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7520a62db4d7039f0800000000000000
+      internalID: -490754594777202089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_19
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 570
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9ba4b35e8f4a910800000000000000
+      internalID: 1847875410554698146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_20
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 577
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8415b842ed991b910800000000000000
+      internalID: 1851430101200884040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_21
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 595
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9af801d001804bb0800000000000000
+      internalID: -4953817749600535907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_22
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 578
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb5b2c0e91d24e60800000000000000
+      internalID: 7945143169374182393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_23
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 572
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ad9f41c37f595f0800000000000000
+      internalID: -750421925465302413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_24
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 580
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7080415e0d545b0800000000000000
+      internalID: -5384668097149401179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_25
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 579
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbf93713cc6b4e90800000000000000
+      internalID: -7040414007299540017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_26
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 565
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4197e4cbdb93f2570800000000000000
+      internalID: 8444031313413830932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_27
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 564
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329956e4a85d83b20800000000000000
+      internalID: 3114473932324182307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_28
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 564
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb907224b676d580800000000000000
+      internalID: -8802717905605059658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_29
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 571
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0c941e7fdddc770800000000000000
+      internalID: 8632800117445476585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_30
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 568
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac6170167ee97370800000000000000
+      internalID: 8320943977393122470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_31
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 561
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfe01224b0ab4430800000000000000
+      internalID: 3768282208751644634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_32
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 546
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305530dc939d6bec0800000000000000
+      internalID: -3551412413859146493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_33
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 142
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8612c8a36ec803700800000000000000
+      internalID: 518068877600235880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_34
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 144
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de7cb23b6a3a9e70800000000000000
+      internalID: 9122668227279486679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_35
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 114
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c194d980e42c460800000000000000
+      internalID: 7260451348180180002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_36
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 138
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19f69335857c6460800000000000000
+      internalID: 7236287916234176795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_37
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 142
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1d55abfcfd15590800000000000000
+      internalID: -7687117005667315205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_38
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 146
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74878cae3e09dcc10800000000000000
+      internalID: 2075474311858649159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_39
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 145
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0176657119223eb0800000000000000
+      internalID: -4741682302706880241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_40
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 130
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397d3771cd884b730800000000000000
+      internalID: 4013983646761605011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_41
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 142
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438e4e4ad2c0de1a0800000000000000
+      internalID: -6778748473943201740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_42
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 136
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78b9984786c4f940800000000000000
+      internalID: 5329102543427057790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_43
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 136
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad63cc09dead5690800000000000000
+      internalID: -7611735547940999763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_44
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 136
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb791946f10a6dce0800000000000000
+      internalID: -1380740179050784833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_45
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 125
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31edebcda63dd18c0800000000000000
+      internalID: -4026830035875865069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_46
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 114
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577c3e1aebb489a10800000000000000
+      internalID: 1916364923578074997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_47
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 126
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6b2a5e87605c710800000000000000
+      internalID: 1712782349602830027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_48
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 125
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05d2d54bcc8954b0800000000000000
+      internalID: -5451171069277580018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_49
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 126
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a65d8b10dda7930800000000000000
+      internalID: 4141865806786292293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_50
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 136
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c1b8ffff95ce490800000000000000
+      internalID: -7715693105553662964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_51
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 112
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa92c16d94b37260800000000000000
+      internalID: 7094212426081671851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_52
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 93
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a22f25ade8d910f0800000000000000
+      internalID: -1145646114998902108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_53
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 112
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193279a20bd953880800000000000000
+      internalID: -8631819730831334511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_54
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 112
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d478bb0fdbc1a5120800000000000000
+      internalID: 2403264953268799309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_55
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 114
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b88dc8ceb20c8470800000000000000
+      internalID: 8398090423575087280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_56
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 112
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e13663ff8c62270800000000000000
+      internalID: 8225482767893470827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_57
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 115
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854560679f6e830d0800000000000000
+      internalID: -3442747956023372712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_58
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 95
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa2123e526456940800000000000000
+      internalID: 5288710465954851492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_59
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 114
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834e437188926ab50800000000000000
+      internalID: 6604011568067044408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_60
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 114
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54a9a5a650352710800000000000000
+      internalID: 1667792385715315802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_61
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 112
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bdff223d0eb63b0800000000000000
+      internalID: -5518069720982496477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_62
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 95
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01fa57edb6336fc0800000000000000
+      internalID: -3502895895905898229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_63
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa03176ee00e9350800000000000000
+      internalID: 6025254375399820031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_64
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f59c6b1bd326f8a0800000000000000
+      internalID: -6271786007101925896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_65
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b6d736208530bf0800000000000000
+      internalID: -359346777977164964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_66
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 95
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0423b0cdbb74efd60800000000000000
+      internalID: 7925851266394829376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_67
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075424fbaf3312960800000000000000
+      internalID: 7575393200257516912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_68
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 95
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5d94b373d4186c0800000000000000
+      internalID: -4142945282590911014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_69
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 99
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfcdf997917365e0800000000000000
+      internalID: -1917564120392151118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_70
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14facfa012c1e8900800000000000000
+      internalID: 688518721278095169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_71
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 47
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ce7b6a75287d370800000000000000
+      internalID: 8347283747325340773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_72
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 23
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c42d283f516d5a0800000000000000
+      internalID: -6496981276819305399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_FrictionPlate_73
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 15
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e92d17450998e70800000000000000
+      internalID: 9117977612949560959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_FrictionPlate_0: -6750727458338724815
+      SPR_FrictionPlate_1: 3030648986411034408
+      SPR_FrictionPlate_10: -3174269103478812357
+      SPR_FrictionPlate_11: 7862394996445618152
+      SPR_FrictionPlate_12: -2090146245453943694
+      SPR_FrictionPlate_13: -6912357183854856572
+      SPR_FrictionPlate_14: -7829970760031836076
+      SPR_FrictionPlate_15: -7289724068443523314
+      SPR_FrictionPlate_16: -1827453674690046546
+      SPR_FrictionPlate_17: 6881218814861492381
+      SPR_FrictionPlate_18: -490754594777202089
+      SPR_FrictionPlate_19: 1847875410554698146
+      SPR_FrictionPlate_2: 8928889178265479662
+      SPR_FrictionPlate_20: 1851430101200884040
+      SPR_FrictionPlate_21: -4953817749600535907
+      SPR_FrictionPlate_22: 7945143169374182393
+      SPR_FrictionPlate_23: -750421925465302413
+      SPR_FrictionPlate_24: -5384668097149401179
+      SPR_FrictionPlate_25: -7040414007299540017
+      SPR_FrictionPlate_26: 8444031313413830932
+      SPR_FrictionPlate_27: 3114473932324182307
+      SPR_FrictionPlate_28: -8802717905605059658
+      SPR_FrictionPlate_29: 8632800117445476585
+      SPR_FrictionPlate_3: -3302935332635793477
+      SPR_FrictionPlate_30: 8320943977393122470
+      SPR_FrictionPlate_31: 3768282208751644634
+      SPR_FrictionPlate_32: -3551412413859146493
+      SPR_FrictionPlate_33: 518068877600235880
+      SPR_FrictionPlate_34: 9122668227279486679
+      SPR_FrictionPlate_35: 7260451348180180002
+      SPR_FrictionPlate_36: 7236287916234176795
+      SPR_FrictionPlate_37: -7687117005667315205
+      SPR_FrictionPlate_38: 2075474311858649159
+      SPR_FrictionPlate_39: -4741682302706880241
+      SPR_FrictionPlate_4: -8341989901161760207
+      SPR_FrictionPlate_40: 4013983646761605011
+      SPR_FrictionPlate_41: -6778748473943201740
+      SPR_FrictionPlate_42: 5329102543427057790
+      SPR_FrictionPlate_43: -7611735547940999763
+      SPR_FrictionPlate_44: -1380740179050784833
+      SPR_FrictionPlate_45: -4026830035875865069
+      SPR_FrictionPlate_46: 1916364923578074997
+      SPR_FrictionPlate_47: 1712782349602830027
+      SPR_FrictionPlate_48: -5451171069277580018
+      SPR_FrictionPlate_49: 4141865806786292293
+      SPR_FrictionPlate_5: 5327150218461650700
+      SPR_FrictionPlate_50: -7715693105553662964
+      SPR_FrictionPlate_51: 7094212426081671851
+      SPR_FrictionPlate_52: -1145646114998902108
+      SPR_FrictionPlate_53: -8631819730831334511
+      SPR_FrictionPlate_54: 2403264953268799309
+      SPR_FrictionPlate_55: 8398090423575087280
+      SPR_FrictionPlate_56: 8225482767893470827
+      SPR_FrictionPlate_57: -3442747956023372712
+      SPR_FrictionPlate_58: 5288710465954851492
+      SPR_FrictionPlate_59: 6604011568067044408
+      SPR_FrictionPlate_6: 3117633493072316216
+      SPR_FrictionPlate_60: 1667792385715315802
+      SPR_FrictionPlate_61: -5518069720982496477
+      SPR_FrictionPlate_62: -3502895895905898229
+      SPR_FrictionPlate_63: 6025254375399820031
+      SPR_FrictionPlate_64: -6271786007101925896
+      SPR_FrictionPlate_65: -359346777977164964
+      SPR_FrictionPlate_66: 7925851266394829376
+      SPR_FrictionPlate_67: 7575393200257516912
+      SPR_FrictionPlate_68: -4142945282590911014
+      SPR_FrictionPlate_69: -1917564120392151118
+      SPR_FrictionPlate_7: 2467581170738341596
+      SPR_FrictionPlate_70: 688518721278095169
+      SPR_FrictionPlate_71: 8347283747325340773
+      SPR_FrictionPlate_72: -6496981276819305399
+      SPR_FrictionPlate_73: 9117977612949560959
+      SPR_FrictionPlate_8: 5815798151158668124
+      SPR_FrictionPlate_9: -1319337618953920178
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

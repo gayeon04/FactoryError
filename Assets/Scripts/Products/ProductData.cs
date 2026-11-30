@@ -10,6 +10,7 @@ public class ProductData : ScriptableObject
 
     [Header("Visual")]
     public Color color = Color.white;
+    public Sprite sprite; // 이 부분 추가
 
     [Header("Physics")]
     [Min(0.001f)]

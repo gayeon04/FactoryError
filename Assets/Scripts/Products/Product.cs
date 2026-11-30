@@ -14,6 +14,7 @@ public class Product : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private PhysicsWorld physicsWorld;
 
+
     private void Awake()
     {
         Body = GetComponent<PhysicsBody>();
@@ -21,8 +22,8 @@ public class Product : MonoBehaviour
     }
 
     public void Initialize(
-        ProductData data,
-        PhysicsWorld world)
+    ProductData data,
+    PhysicsWorld world)
     {
         Data = data;
         physicsWorld = world;
@@ -31,19 +32,34 @@ public class Product : MonoBehaviour
         Body.radius = data.radius;
         Body.restitution = data.restitution;
 
-        spriteRenderer.color = data.color;
+        // 제품 이미지 적용
+        if (data.sprite != null)
+        {
+            spriteRenderer.sprite = data.sprite;
+            spriteRenderer.color = Color.white;
+        }
+        else
+        {
+            spriteRenderer.color = data.color;
+        }
 
-        // 기본 Circle Sprite의 지름이 1이라는 전제
+        // 제품 크기 보정
         float diameter = data.radius * 2f;
 
-        transform.localScale =
-            new Vector3(diameter, diameter, 1f);
+        if (spriteRenderer.sprite != null)
+        {
+            Vector2 spriteSize =
+                spriteRenderer.sprite.bounds.size;
+
+            transform.localScale = new Vector3(
+                diameter / spriteSize.x,
+                diameter / spriteSize.y,
+                1f
+            );
+        }
 
         IsCollected = false;
         IsBroken = false;
-
-        Body.velocity = Vector2.zero;
-        Body.acceleration = Vector2.zero;
 
         physicsWorld.RegisterBody(Body);
     }

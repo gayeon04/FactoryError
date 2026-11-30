@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 4cf85c254bf62134cb0fa8ea16687cdd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7217712060280204957
+    second: SPR_Conveyor_0
+  - first:
+      213: 5850952139228475303
+    second: SPR_Conveyor_1
+  - first:
+      213: 7261744139417616087
+    second: SPR_Conveyor_2
+  - first:
+      213: 1367623349766139280
+    second: SPR_Conveyor_3
+  - first:
+      213: 2855906885692235168
+    second: SPR_Conveyor_4
+  - first:
+      213: 8885139458177059828
+    second: SPR_Conveyor_5
+  - first:
+      213: 1282702195853075497
+    second: SPR_Conveyor_6
+  - first:
+      213: -4487584832865848214
+    second: SPR_Conveyor_7
+  - first:
+      213: -7455263536880241061
+    second: SPR_Conveyor_8
+  - first:
+      213: -363546183543884836
+    second: SPR_Conveyor_9
+  - first:
+      213: -50201153214290377
+    second: SPR_Conveyor_10
+  - first:
+      213: -3559597327586662553
+    second: SPR_Conveyor_11
+  - first:
+      213: -9210235402051799626
+    second: SPR_Conveyor_12
+  - first:
+      213: -4529533254446324074
+    second: SPR_Conveyor_13
+  - first:
+      213: -4524330148034781092
+    second: SPR_Conveyor_14
+  - first:
+      213: 5860450583850420017
+    second: SPR_Conveyor_15
+  - first:
+      213: -2270386190495141911
+    second: SPR_Conveyor_16
+  - first:
+      213: -9097598743617693743
+    second: SPR_Conveyor_17
+  - first:
+      213: 6459252449969834671
+    second: SPR_Conveyor_18
+  - first:
+      213: -8209046056002584266
+    second: SPR_Conveyor_19
+  - first:
+      213: 6407125394557114607
+    second: SPR_Conveyor_20
+  - first:
+      213: -5180038394114818046
+    second: SPR_Conveyor_21
+  - first:
+      213: -8371515761148646845
+    second: SPR_Conveyor_22
+  - first:
+      213: -3782867113788633411
+    second: SPR_Conveyor_23
+  - first:
+      213: -8956311311375276260
+    second: SPR_Conveyor_24
+  - first:
+      213: 6620184946805306700
+    second: SPR_Conveyor_25
+  - first:
+      213: 5941138309202090127
+    second: SPR_Conveyor_26
+  - first:
+      213: -7600580993816342331
+    second: SPR_Conveyor_27
+  - first:
+      213: 6723449558074431525
+    second: SPR_Conveyor_28
+  - first:
+      213: 2844952893182715048
+    second: SPR_Conveyor_29
+  - first:
+      213: 3671328785953297663
+    second: SPR_Conveyor_30
+  - first:
+      213: 2380423022370409052
+    second: SPR_Conveyor_31
+  - first:
+      213: -3388230638872573706
+    second: SPR_Conveyor_32
+  - first:
+      213: 4387872406798090970
+    second: SPR_Conveyor_33
+  - first:
+      213: 7932808836535554108
+    second: SPR_Conveyor_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_Conveyor_0
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 212
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36112fb4f1985db90800000000000000
+      internalID: -7217712060280204957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_1
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 230
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af668098f1c23150800000000000000
+      internalID: 5850952139228475303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_2
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 213
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7def2c702d5e6c460800000000000000
+      internalID: 7261744139417616087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_3
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 231
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d275dc036caf210800000000000000
+      internalID: 1367623349766139280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_4
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 211
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad17496e2832a720800000000000000
+      internalID: 2855906885692235168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_5
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 229
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb4370034b5e4b70800000000000000
+      internalID: 8885139458177059828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_6
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 210
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924af60e9d21dc110800000000000000
+      internalID: 1282702195853075497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_7
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 209
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64b999ee55e8b1c0800000000000000
+      internalID: -4487584832865848214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_8
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 211
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56b4591055998890800000000000000
+      internalID: -7455263536880241061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_9
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 227
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3fa661cac64faf0800000000000000
+      internalID: -363546183543884836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_10
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 234
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736e85f2156ad4ff0800000000000000
+      internalID: -50201153214290377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_11
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 235
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76764c11715c99ec0800000000000000
+      internalID: -3559597327586662553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_12
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 206
+        width: 83
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5b9f223bbae2080800000000000000
+      internalID: -9210235402051799626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_13
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 216
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696686ae08dd321c0800000000000000
+      internalID: -4529533254446324074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_14
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 221
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50ebc783b95631c0800000000000000
+      internalID: -4524330148034781092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_15
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 206
+        width: 47
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137822a81c0845150800000000000000
+      internalID: 5860450583850420017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_16
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 228
+        width: 39
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efa59ce9c7fd70e0800000000000000
+      internalID: -2270386190495141911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_17
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 210
+        width: 67
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d790a1d426deb180800000000000000
+      internalID: -9097598743617693743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_18
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 215
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa060371efd3a950800000000000000
+      internalID: 6459252449969834671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_19
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 211
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631052ffa1c931e80800000000000000
+      internalID: -8209046056002584266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_20
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 220
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe816f5999eaae850800000000000000
+      internalID: 6407125394557114607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_21
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 212
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200c6eb868ecc18b0800000000000000
+      internalID: -5180038394114818046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_22
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 214
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34aa629f4c662db80800000000000000
+      internalID: -8371515761148646845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_23
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 208
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe0f1a076e808bc0800000000000000
+      internalID: -3782867113788633411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_24
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 204
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17e9ab905ac4b380800000000000000
+      internalID: -8956311311375276260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_25
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 210
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45f7b5422f9fdb50800000000000000
+      internalID: 6620184946805306700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_26
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 210
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88947190d9237250800000000000000
+      internalID: 5941138309202090127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_27
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 205
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0ddf01bdf458690800000000000000
+      internalID: -7600580993816342331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_28
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 208
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528984e20cd7e4d50800000000000000
+      internalID: 6723449558074431525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_29
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 14
+        width: 814
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a420e8459d4b7720800000000000000
+      internalID: 2844952893182715048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_30
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 27
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4996c441e23f230800000000000000
+      internalID: 3671328785953297663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_31
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 20
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5acc877026f80120800000000000000
+      internalID: 2380423022370409052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_32
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 27
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8c7e08f269af0d0800000000000000
+      internalID: -3388230638872573706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_33
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 27
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad240feb4bad4ec30800000000000000
+      internalID: 4387872406798090970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Conveyor_34
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 27
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3018c46b9ff61e60800000000000000
+      internalID: 7932808836535554108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_Conveyor_0: -7217712060280204957
+      SPR_Conveyor_1: 5850952139228475303
+      SPR_Conveyor_10: -50201153214290377
+      SPR_Conveyor_11: -3559597327586662553
+      SPR_Conveyor_12: -9210235402051799626
+      SPR_Conveyor_13: -4529533254446324074
+      SPR_Conveyor_14: -4524330148034781092
+      SPR_Conveyor_15: 5860450583850420017
+      SPR_Conveyor_16: -2270386190495141911
+      SPR_Conveyor_17: -9097598743617693743
+      SPR_Conveyor_18: 6459252449969834671
+      SPR_Conveyor_19: -8209046056002584266
+      SPR_Conveyor_2: 7261744139417616087
+      SPR_Conveyor_20: 6407125394557114607
+      SPR_Conveyor_21: -5180038394114818046
+      SPR_Conveyor_22: -8371515761148646845
+      SPR_Conveyor_23: -3782867113788633411
+      SPR_Conveyor_24: -8956311311375276260
+      SPR_Conveyor_25: 6620184946805306700
+      SPR_Conveyor_26: 5941138309202090127
+      SPR_Conveyor_27: -7600580993816342331
+      SPR_Conveyor_28: 6723449558074431525
+      SPR_Conveyor_29: 2844952893182715048
+      SPR_Conveyor_3: 1367623349766139280
+      SPR_Conveyor_30: 3671328785953297663
+      SPR_Conveyor_31: 2380423022370409052
+      SPR_Conveyor_32: -3388230638872573706
+      SPR_Conveyor_33: 4387872406798090970
+      SPR_Conveyor_34: 7932808836535554108
+      SPR_Conveyor_4: 2855906885692235168
+      SPR_Conveyor_5: 8885139458177059828
+      SPR_Conveyor_6: 1282702195853075497
+      SPR_Conveyor_7: -4487584832865848214
+      SPR_Conveyor_8: -7455263536880241061
+      SPR_Conveyor_9: -363546183543884836
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

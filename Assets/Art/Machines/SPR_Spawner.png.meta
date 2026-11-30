@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 706fcfa762cfc5f468311b031eef7f82
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6858532907783828763
+    second: SPR_Spawner_0
+  - first:
+      213: 3287910335921580376
+    second: SPR_Spawner_1
+  - first:
+      213: -9044138687116580827
+    second: SPR_Spawner_2
+  - first:
+      213: -561622864402107170
+    second: SPR_Spawner_3
+  - first:
+      213: 3345266930533697451
+    second: SPR_Spawner_4
+  - first:
+      213: -2749087098892407064
+    second: SPR_Spawner_5
+  - first:
+      213: 5234285487954381753
+    second: SPR_Spawner_6
+  - first:
+      213: -7648324048752864570
+    second: SPR_Spawner_7
+  - first:
+      213: 528076361909025998
+    second: SPR_Spawner_8
+  - first:
+      213: 618988382505929289
+    second: SPR_Spawner_9
+  - first:
+      213: -568232297551765704
+    second: SPR_Spawner_10
+  - first:
+      213: 3267668973223201877
+    second: SPR_Spawner_11
+  - first:
+      213: -2985672633776397976
+    second: SPR_Spawner_12
+  - first:
+      213: -5134134286657087648
+    second: SPR_Spawner_13
+  - first:
+      213: -427483616809991541
+    second: SPR_Spawner_14
+  - first:
+      213: 7836237352789676824
+    second: SPR_Spawner_15
+  - first:
+      213: -2020091257217454358
+    second: SPR_Spawner_16
+  - first:
+      213: 6399657567254170764
+    second: SPR_Spawner_17
+  - first:
+      213: 5818268189986608937
+    second: SPR_Spawner_18
+  - first:
+      213: 1707849626974344315
+    second: SPR_Spawner_19
+  - first:
+      213: -7676934229052770926
+    second: SPR_Spawner_20
+  - first:
+      213: -7745637102378182324
+    second: SPR_Spawner_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_Spawner_0
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1164
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1538c077576e2f50800000000000000
+      internalID: 6858532907783828763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_1
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1179
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859e0f9c70101ad20800000000000000
+      internalID: 3287910335921580376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_2
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1142
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5286c0f28c3cc7280800000000000000
+      internalID: -9044138687116580827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_3
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1162
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4339dfaf6b438f0800000000000000
+      internalID: -561622864402107170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_4
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1124
+        width: 79
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba78251ac86cc6e20800000000000000
+      internalID: 3345266930533697451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_5
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1107
+        width: 120
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eea8ed49d749d9d0800000000000000
+      internalID: -2749087098892407064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_6
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1164
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbc08a3beae3a840800000000000000
+      internalID: 5234285487954381753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_7
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1113
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2120bdcc1bbd590800000000000000
+      internalID: -7648324048752864570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_8
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1124
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc3edd37aa145700800000000000000
+      internalID: 528076361909025998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_9
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1137
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a0c5387a6179800800000000000000
+      internalID: 618988382505929289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 1175
+        height: 1102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fd58a6cbb3d18f0800000000000000
+      internalID: -568232297551765704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_11
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1112
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cc8884e97195d20800000000000000
+      internalID: 3267668973223201877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_12
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1070
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8612720fe82c096d0800000000000000
+      internalID: -2985672633776397976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_13
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1112
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06796ae6114efb8b0800000000000000
+      internalID: -5134134286657087648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_14
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1082
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82cdb85ae5411af0800000000000000
+      internalID: -427483616809991541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_15
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1092
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8131dacaa58efbc60800000000000000
+      internalID: 7836237352789676824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_16
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1098
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee6ea754b137f3e0800000000000000
+      internalID: -2020091257217454358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_17
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1094
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c435c86a620d850800000000000000
+      internalID: 6399657567254170764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_18
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1098
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9275b10a714aeb050800000000000000
+      internalID: 5818268189986608937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_19
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 1068
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74d699ef2083b710800000000000000
+      internalID: 1707849626974344315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_20
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 714
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295b5492efc067590800000000000000
+      internalID: -7676934229052770926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Spawner_21
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 93
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4999a1f718f18490800000000000000
+      internalID: -7745637102378182324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_Spawner_0: 6858532907783828763
+      SPR_Spawner_1: 3287910335921580376
+      SPR_Spawner_10: -568232297551765704
+      SPR_Spawner_11: 3267668973223201877
+      SPR_Spawner_12: -2985672633776397976
+      SPR_Spawner_13: -5134134286657087648
+      SPR_Spawner_14: -427483616809991541
+      SPR_Spawner_15: 7836237352789676824
+      SPR_Spawner_16: -2020091257217454358
+      SPR_Spawner_17: 6399657567254170764
+      SPR_Spawner_18: 5818268189986608937
+      SPR_Spawner_19: 1707849626974344315
+      SPR_Spawner_2: -9044138687116580827
+      SPR_Spawner_20: -7676934229052770926
+      SPR_Spawner_21: -7745637102378182324
+      SPR_Spawner_3: -561622864402107170
+      SPR_Spawner_4: 3345266930533697451
+      SPR_Spawner_5: -2749087098892407064
+      SPR_Spawner_6: 5234285487954381753
+      SPR_Spawner_7: -7648324048752864570
+      SPR_Spawner_8: 528076361909025998
+      SPR_Spawner_9: 618988382505929289
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

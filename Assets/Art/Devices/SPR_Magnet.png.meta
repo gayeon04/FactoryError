@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 33ab5cf829d442a419a8e22370291342
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -219977323909794690
+    second: SPR_Magnet_0
+  - first:
+      213: -7250917274381571721
+    second: SPR_Magnet_1
+  - first:
+      213: -1653837910342690172
+    second: SPR_Magnet_2
+  - first:
+      213: 2899839639413127336
+    second: SPR_Magnet_3
+  - first:
+      213: -4069533006937938307
+    second: SPR_Magnet_4
+  - first:
+      213: 307798219771171310
+    second: SPR_Magnet_5
+  - first:
+      213: 6597781463009039203
+    second: SPR_Magnet_6
+  - first:
+      213: -5656961126026678126
+    second: SPR_Magnet_7
+  - first:
+      213: -7740724080789112200
+    second: SPR_Magnet_8
+  - first:
+      213: 661527436278645375
+    second: SPR_Magnet_9
+  - first:
+      213: 5621549215091875661
+    second: SPR_Magnet_10
+  - first:
+      213: 2618479935289758099
+    second: SPR_Magnet_11
+  - first:
+      213: -608727332947202973
+    second: SPR_Magnet_12
+  - first:
+      213: 4236019291192742780
+    second: SPR_Magnet_13
+  - first:
+      213: 7454876758720856063
+    second: SPR_Magnet_14
+  - first:
+      213: -4710599722264833546
+    second: SPR_Magnet_15
+  - first:
+      213: 688042059107036413
+    second: SPR_Magnet_16
+  - first:
+      213: -5957675896892993497
+    second: SPR_Magnet_17
+  - first:
+      213: -6623275754893857969
+    second: SPR_Magnet_18
+  - first:
+      213: -4944781635196587327
+    second: SPR_Magnet_19
+  - first:
+      213: -7217287284659277559
+    second: SPR_Magnet_20
+  - first:
+      213: -2086861822410946585
+    second: SPR_Magnet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_Magnet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1220
+        height: 1232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7437b51acb72fcf0800000000000000
+      internalID: -219977323909794690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_1
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1179
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7792ebce7219f5b90800000000000000
+      internalID: -7250917274381571721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_2
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1226
+        width: 80
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a13f5de236c09e0800000000000000
+      internalID: -1653837910342690172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_3
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1220
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8f0dcb9cc4e3820800000000000000
+      internalID: 2899839639413127336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_4
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1173
+        width: 60
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76acbf9a4d1687c0800000000000000
+      internalID: -4069533006937938307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_5
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1189
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee155ff99d4854400800000000000000
+      internalID: 307798219771171310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_6
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1187
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3639f48b847009b50800000000000000
+      internalID: 6597781463009039203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_7
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1142
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2907cf6e3df6e71b0800000000000000
+      internalID: -5656961126026678126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_8
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1134
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ab04ce57c639490800000000000000
+      internalID: -7740724080789112200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_9
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1134
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f724098c2b73e2900800000000000000
+      internalID: 661527436278645375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_10
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1134
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f5de41a31c30e40800000000000000
+      internalID: 5621549215091875661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_11
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 69
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3911f6ab0a5b65420800000000000000
+      internalID: 2618479935289758099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_12
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 63
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c6c9247bd5d87f0800000000000000
+      internalID: -608727332947202973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_13
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 66
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73de391a1d59ca30800000000000000
+      internalID: 4236019291192742780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_14
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 49
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff3fd71aea057760800000000000000
+      internalID: 7454876758720856063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_15
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 53
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1d95ba28690aeb0800000000000000
+      internalID: -4710599722264833546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_16
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 33
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc6a9b7b9a6c8900800000000000000
+      internalID: 688042059107036413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_17
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72059ce3655125da0800000000000000
+      internalID: -5957675896892993497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_18
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b2814eac56514a0800000000000000
+      internalID: -6623275754893857969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_19
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 55
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c27b362d4b906bb0800000000000000
+      internalID: -4944781635196587327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_20
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 31
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901b0f3147b07db90800000000000000
+      internalID: -7217287284659277559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Magnet_21
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 13
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e70fdbaa3af903e0800000000000000
+      internalID: -2086861822410946585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_Magnet_0: -219977323909794690
+      SPR_Magnet_1: -7250917274381571721
+      SPR_Magnet_10: 5621549215091875661
+      SPR_Magnet_11: 2618479935289758099
+      SPR_Magnet_12: -608727332947202973
+      SPR_Magnet_13: 4236019291192742780
+      SPR_Magnet_14: 7454876758720856063
+      SPR_Magnet_15: -4710599722264833546
+      SPR_Magnet_16: 688042059107036413
+      SPR_Magnet_17: -5957675896892993497
+      SPR_Magnet_18: -6623275754893857969
+      SPR_Magnet_19: -4944781635196587327
+      SPR_Magnet_2: -1653837910342690172
+      SPR_Magnet_20: -7217287284659277559
+      SPR_Magnet_21: -2086861822410946585
+      SPR_Magnet_3: 2899839639413127336
+      SPR_Magnet_4: -4069533006937938307
+      SPR_Magnet_5: 307798219771171310
+      SPR_Magnet_6: 6597781463009039203
+      SPR_Magnet_7: -5656961126026678126
+      SPR_Magnet_8: -7740724080789112200
+      SPR_Magnet_9: 661527436278645375
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

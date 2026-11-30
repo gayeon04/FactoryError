@@ -1,0 +1,2535 @@
+fileFormatVersion: 2
+guid: 605c1ef50bc04524588113f0063f1d30
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1183371849613936545
+    second: SPR_Reflector_0
+  - first:
+      213: -5458432651634610675
+    second: SPR_Reflector_1
+  - first:
+      213: -7396055516584478098
+    second: SPR_Reflector_2
+  - first:
+      213: -8714869672893295296
+    second: SPR_Reflector_3
+  - first:
+      213: -4059692396422087488
+    second: SPR_Reflector_4
+  - first:
+      213: 7011817808034269749
+    second: SPR_Reflector_5
+  - first:
+      213: -7076529555683925151
+    second: SPR_Reflector_6
+  - first:
+      213: -1759563358458401543
+    second: SPR_Reflector_7
+  - first:
+      213: 85036944692171662
+    second: SPR_Reflector_8
+  - first:
+      213: -8062472630104268107
+    second: SPR_Reflector_9
+  - first:
+      213: 2082486024316141422
+    second: SPR_Reflector_10
+  - first:
+      213: 7220109936015741829
+    second: SPR_Reflector_11
+  - first:
+      213: -5749340036818704603
+    second: SPR_Reflector_12
+  - first:
+      213: -941179131018976304
+    second: SPR_Reflector_13
+  - first:
+      213: 7296100643038229376
+    second: SPR_Reflector_14
+  - first:
+      213: 8739071237451078274
+    second: SPR_Reflector_15
+  - first:
+      213: 5112519407905270472
+    second: SPR_Reflector_16
+  - first:
+      213: -9089897629654131969
+    second: SPR_Reflector_17
+  - first:
+      213: -4648146084782469900
+    second: SPR_Reflector_18
+  - first:
+      213: 1295526709607110482
+    second: SPR_Reflector_19
+  - first:
+      213: 7275872081175609882
+    second: SPR_Reflector_20
+  - first:
+      213: -2116104984963531058
+    second: SPR_Reflector_21
+  - first:
+      213: -3640234950125024413
+    second: SPR_Reflector_22
+  - first:
+      213: -3412502629155117100
+    second: SPR_Reflector_23
+  - first:
+      213: -7972388602282650633
+    second: SPR_Reflector_24
+  - first:
+      213: -505655836990269987
+    second: SPR_Reflector_25
+  - first:
+      213: -7170482239502613541
+    second: SPR_Reflector_26
+  - first:
+      213: -8132085469458294269
+    second: SPR_Reflector_27
+  - first:
+      213: 8142410344949224653
+    second: SPR_Reflector_28
+  - first:
+      213: -5227319147970149284
+    second: SPR_Reflector_29
+  - first:
+      213: -7814656655690856080
+    second: SPR_Reflector_30
+  - first:
+      213: 1906113948291034654
+    second: SPR_Reflector_31
+  - first:
+      213: 6369365226329536431
+    second: SPR_Reflector_32
+  - first:
+      213: 5374500126860079829
+    second: SPR_Reflector_33
+  - first:
+      213: 3135113812955942564
+    second: SPR_Reflector_34
+  - first:
+      213: -878748255520110322
+    second: SPR_Reflector_35
+  - first:
+      213: -5607615254650403208
+    second: SPR_Reflector_36
+  - first:
+      213: 4285721541041753966
+    second: SPR_Reflector_37
+  - first:
+      213: -4977878715151862622
+    second: SPR_Reflector_38
+  - first:
+      213: 8291668714553683013
+    second: SPR_Reflector_39
+  - first:
+      213: -8467234179238479336
+    second: SPR_Reflector_40
+  - first:
+      213: 1621827673251922343
+    second: SPR_Reflector_41
+  - first:
+      213: 6505818722553093743
+    second: SPR_Reflector_42
+  - first:
+      213: 6025110147910885630
+    second: SPR_Reflector_43
+  - first:
+      213: 2918182281729301651
+    second: SPR_Reflector_44
+  - first:
+      213: -2159968346226494796
+    second: SPR_Reflector_45
+  - first:
+      213: -6915309825842771552
+    second: SPR_Reflector_46
+  - first:
+      213: 8269406790959896918
+    second: SPR_Reflector_47
+  - first:
+      213: 5006490650043864929
+    second: SPR_Reflector_48
+  - first:
+      213: -8918305552359884032
+    second: SPR_Reflector_49
+  - first:
+      213: 3708478547129406917
+    second: SPR_Reflector_50
+  - first:
+      213: 6668486352505408198
+    second: SPR_Reflector_51
+  - first:
+      213: 111903682090746776
+    second: SPR_Reflector_52
+  - first:
+      213: -1517410971047158436
+    second: SPR_Reflector_53
+  - first:
+      213: 1123239098234121170
+    second: SPR_Reflector_54
+  - first:
+      213: -4806776163271558696
+    second: SPR_Reflector_55
+  - first:
+      213: 7566211337137456261
+    second: SPR_Reflector_56
+  - first:
+      213: 6305647750558051766
+    second: SPR_Reflector_57
+  - first:
+      213: 5437477651741197045
+    second: SPR_Reflector_58
+  - first:
+      213: 4230857156592456281
+    second: SPR_Reflector_59
+  - first:
+      213: -3695681559852593927
+    second: SPR_Reflector_60
+  - first:
+      213: -105732530671956200
+    second: SPR_Reflector_61
+  - first:
+      213: 7941192188050387638
+    second: SPR_Reflector_62
+  - first:
+      213: -40027121805651806
+    second: SPR_Reflector_63
+  - first:
+      213: -833398832848069889
+    second: SPR_Reflector_64
+  - first:
+      213: 9194113127788995465
+    second: SPR_Reflector_65
+  - first:
+      213: -1883105729763670398
+    second: SPR_Reflector_66
+  - first:
+      213: -3664146537468979502
+    second: SPR_Reflector_67
+  - first:
+      213: -4792783583745563907
+    second: SPR_Reflector_68
+  - first:
+      213: -1093507228679929941
+    second: SPR_Reflector_69
+  - first:
+      213: 3032092617142416160
+    second: SPR_Reflector_70
+  - first:
+      213: -983023422846416214
+    second: SPR_Reflector_71
+  - first:
+      213: -962039584952247344
+    second: SPR_Reflector_72
+  - first:
+      213: 8503493899018652104
+    second: SPR_Reflector_73
+  - first:
+      213: 3910352054312409080
+    second: SPR_Reflector_74
+  - first:
+      213: 3017762367848160369
+    second: SPR_Reflector_75
+  - first:
+      213: 8185511477407500988
+    second: SPR_Reflector_76
+  - first:
+      213: 5558110495676203442
+    second: SPR_Reflector_77
+  - first:
+      213: 4751663481423681210
+    second: SPR_Reflector_78
+  - first:
+      213: -1184310638522824889
+    second: SPR_Reflector_79
+  - first:
+      213: -8591586865742674615
+    second: SPR_Reflector_80
+  - first:
+      213: 4735029867956839052
+    second: SPR_Reflector_81
+  - first:
+      213: -2843503692361866659
+    second: SPR_Reflector_82
+  - first:
+      213: 1564247933665426951
+    second: SPR_Reflector_83
+  - first:
+      213: -6400713792784970015
+    second: SPR_Reflector_84
+  - first:
+      213: 5339332752603612288
+    second: SPR_Reflector_85
+  - first:
+      213: -3502113629772241279
+    second: SPR_Reflector_86
+  - first:
+      213: 1908484269931047715
+    second: SPR_Reflector_87
+  - first:
+      213: -549744624883884937
+    second: SPR_Reflector_88
+  - first:
+      213: -6572646591940556899
+    second: SPR_Reflector_89
+  - first:
+      213: 4497012557346545695
+    second: SPR_Reflector_90
+  - first:
+      213: -4297824265280259178
+    second: SPR_Reflector_91
+  - first:
+      213: 7777218462511283569
+    second: SPR_Reflector_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SPR_Reflector_0
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 511
+        width: 254
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a78f6d6d6e2c6010800000000000000
+      internalID: 1183371849613936545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_1
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 644
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0eece06c60cf34b0800000000000000
+      internalID: -5458432651634610675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_2
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 490
+        width: 479
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6af9e291beeb5990800000000000000
+      internalID: -7396055516584478098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_3
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 570
+        width: 112
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045de53b4309e0780800000000000000
+      internalID: -8714869672893295296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_4
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 625
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc38ed464319a7c0800000000000000
+      internalID: -4059692396422087488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_5
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 544
+        width: 39
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a04ad652bfe4160800000000000000
+      internalID: 7011817808034269749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_6
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 353
+        width: 255
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16328e6bcdd1bcd90800000000000000
+      internalID: -7076529555683925151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_7
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 542
+        width: 83
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc2b43b276c497e0800000000000000
+      internalID: -1759563358458401543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_8
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 594
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83592196ac1e2100800000000000000
+      internalID: 85036944692171662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_9
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 608
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b263571cd75c1090800000000000000
+      internalID: -8062472630104268107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 609
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f3411710a76ec10800000000000000
+      internalID: 2082486024316141422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_11
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 484
+        width: 158
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5839c77abbbf23460800000000000000
+      internalID: 7220109936015741829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_12
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 596
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5276d74a2bd3630b0800000000000000
+      internalID: -5749340036818704603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_13
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 554
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d36a91219240f2f0800000000000000
+      internalID: -941179131018976304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_14
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 538
+        width: 62
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083fac1e0e4f04560800000000000000
+      internalID: 7296100643038229376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_15
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 566
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ada172dfa674970800000000000000
+      internalID: 8739071237451078274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_16
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 530
+        width: 106
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caeb7f605153f640800000000000000
+      internalID: 5112519407905270472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_17
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 538
+        width: 35
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffadcc324423ad180800000000000000
+      internalID: -9089897629654131969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_18
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 582
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc0b6843c77e7fb0800000000000000
+      internalID: -4648146084782469900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_19
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 576
+        width: 55
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257992bada2aaf110800000000000000
+      internalID: 1295526709607110482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_20
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 544
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1287adcb1719f460800000000000000
+      internalID: 7275872081175609882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_21
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 580
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eceb0df4ab512a2e0800000000000000
+      internalID: -2116104984963531058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_22
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 578
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b06d289994b7dc0800000000000000
+      internalID: -3640234950125024413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_23
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 530
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d76f1260fa54a0d0800000000000000
+      internalID: -3412502629155117100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_24
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 529
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3d1954ec26c5190800000000000000
+      internalID: -7972388602282650633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_25
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 548
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5979102bc8bf8f0800000000000000
+      internalID: -505655836990269987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_26
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 496
+        width: 74
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3033ed4645d7c90800000000000000
+      internalID: -7170482239502613541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_27
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 560
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a92d5e957052f80800000000000000
+      internalID: -8132085469458294269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_28
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 562
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc41a228117aff070800000000000000
+      internalID: 8142410344949224653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_29
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 562
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5444a13ee4d477b0800000000000000
+      internalID: -5227319147970149284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_30
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 538
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07987ebec23cc8390800000000000000
+      internalID: -7814656655690856080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_31
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 13
+        width: 1807
+        height: 536
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1eed457980e37a10800000000000000
+      internalID: 1906113948291034654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_32
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 544
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7f8105de7846850800000000000000
+      internalID: 6369365226329536431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_33
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 538
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d279cad36f069a40800000000000000
+      internalID: 5374500126860079829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_34
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 524
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aec8aff669228b20800000000000000
+      internalID: 3135113812955942564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_35
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 514
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09cabe0e1f0ec3f0800000000000000
+      internalID: -878748255520110322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_36
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 537
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8764085e2afbd22b0800000000000000
+      internalID: -5607615254650403208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_37
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 540
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f880ce801f97b30800000000000000
+      internalID: 4285721541041753966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_38
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 528
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a43568bea50beab0800000000000000
+      internalID: -4977878715151862622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_39
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 494
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c2136c3cce11370800000000000000
+      internalID: 8291668714553683013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_40
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 529
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ab17410675e7a80800000000000000
+      internalID: -8467234179238479336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_41
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 512
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1441f0da3e18610800000000000000
+      internalID: 1621827673251922343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_42
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 513
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6edcdaa8af494a50800000000000000
+      internalID: 6505818722553093743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_43
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 523
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef064d2d1cd7d9350800000000000000
+      internalID: 6025110147910885630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_44
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 506
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c5054f2577f7820800000000000000
+      internalID: 2918182281729301651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_45
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 498
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2f41dab304602e0800000000000000
+      internalID: -2159968346226494796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_46
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 502
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a98fde2a52e700a0800000000000000
+      internalID: -6915309825842771552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_47
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 498
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6591e56c9a5d2c270800000000000000
+      internalID: 8269406790959896918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_48
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 493
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167dd2f78b0aa7540800000000000000
+      internalID: 5006490650043864929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_49
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 494
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bf131f950db3480800000000000000
+      internalID: -8918305552359884032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_50
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 501
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c51eca1799277330800000000000000
+      internalID: 3708478547129406917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_51
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 192
+        width: 9
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca00a6a1093b8c50800000000000000
+      internalID: 6668486352505408198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_52
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 247
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893c3145ecf8d8100800000000000000
+      internalID: 111903682090746776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_53
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 191
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d147ce2c211fae0800000000000000
+      internalID: -1517410971047158436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_54
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 152
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db2318320c869f00800000000000000
+      internalID: 1123239098234121170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_55
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 174
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d932610c86ea4db0800000000000000
+      internalID: -4806776163271558696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_56
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 173
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5848c95af15900960800000000000000
+      internalID: 7566211337137456261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_57
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bde0ca6839228750800000000000000
+      internalID: 6305647750558051766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_58
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 144
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2c8228d1dc57b40800000000000000
+      internalID: 5437477651741197045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_59
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 190
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952dc1afa2607ba30800000000000000
+      internalID: 4230857156592456281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_60
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 164
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc460ea33d46bcc0800000000000000
+      internalID: -3695681559852593927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_61
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 166
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f4814d2dc588ef0800000000000000
+      internalID: -105732530671956200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_62
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 166
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2b9d58838c43e60800000000000000
+      internalID: 7941192188050387638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_63
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 167
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a094677b8bc17ff0800000000000000
+      internalID: -40027121805651806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_64
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 160
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa9dd35d2c2f64f0800000000000000
+      internalID: -833398832848069889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_65
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 161
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9836e9e5d2d089f70800000000000000
+      internalID: 9194113127788995465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_66
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 174
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2860feed05dddd5e0800000000000000
+      internalID: -1883105729763670398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_67
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 166
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d61f2d3326562dc0800000000000000
+      internalID: -3664146537468979502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_68
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 171
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2a58d49bc9c7db0800000000000000
+      internalID: -4792783583745563907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_69
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 168
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baff53b18f413d0f0800000000000000
+      internalID: -1093507228679929941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_70
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 144
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023bbdaab28241a20800000000000000
+      internalID: 3032092617142416160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_71
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 128
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaac95bb7699b52f0800000000000000
+      internalID: -983023422846416214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_72
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 126
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db9e07381626a2f0800000000000000
+      internalID: -962039584952247344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_73
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 114
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c945b0d5aa720670800000000000000
+      internalID: 8503493899018652104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_74
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 112
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f79208b97c544630800000000000000
+      internalID: 3910352054312409080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_75
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 114
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c912082ee31e920800000000000000
+      internalID: 3017762367848160369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_76
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 117
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbac1cbe157c89170800000000000000
+      internalID: 8185511477407500988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_77
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 110
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b186253c00622d40800000000000000
+      internalID: 5558110495676203442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_78
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 87
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6547ec2cc41f140800000000000000
+      internalID: 4751663481423681210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_79
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747812fbfbb709fe0800000000000000
+      internalID: -1184310638522824889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_80
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 79
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9450f7a044d84c880800000000000000
+      internalID: -8591586865742674615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_81
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 84
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82ae60e39436b140800000000000000
+      internalID: 4735029867956839052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_82
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 78
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5262431578d988d0800000000000000
+      internalID: -2843503692361866659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_83
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 77
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e34ca353355b510800000000000000
+      internalID: 1564247933665426951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_84
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eecb18c7b81c27a0800000000000000
+      internalID: -6400713792784970015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_85
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 87
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0840c8879de191a40800000000000000
+      internalID: 5339332752603612288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_86
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 87
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1862f5e653ef56fc0800000000000000
+      internalID: -3502113629772241279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_87
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 85
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b29a8f45c4c7a10800000000000000
+      internalID: 1908484269931047715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_88
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 79
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c9d942d2aee58f0800000000000000
+      internalID: -549744624883884937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_89
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 79
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97833d7fb449c4a0800000000000000
+      internalID: -6572646591940556899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_90
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 79
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10ac1f3819986e30800000000000000
+      internalID: 4497012557346545695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_91
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 71
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b7ae00a9f0b54c0800000000000000
+      internalID: -4297824265280259178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SPR_Reflector_92
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d38967cfa3eeb60800000000000000
+      internalID: 7777218462511283569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SPR_Reflector_0: 1183371849613936545
+      SPR_Reflector_1: -5458432651634610675
+      SPR_Reflector_10: 2082486024316141422
+      SPR_Reflector_11: 7220109936015741829
+      SPR_Reflector_12: -5749340036818704603
+      SPR_Reflector_13: -941179131018976304
+      SPR_Reflector_14: 7296100643038229376
+      SPR_Reflector_15: 8739071237451078274
+      SPR_Reflector_16: 5112519407905270472
+      SPR_Reflector_17: -9089897629654131969
+      SPR_Reflector_18: -4648146084782469900
+      SPR_Reflector_19: 1295526709607110482
+      SPR_Reflector_2: -7396055516584478098
+      SPR_Reflector_20: 7275872081175609882
+      SPR_Reflector_21: -2116104984963531058
+      SPR_Reflector_22: -3640234950125024413
+      SPR_Reflector_23: -3412502629155117100
+      SPR_Reflector_24: -7972388602282650633
+      SPR_Reflector_25: -505655836990269987
+      SPR_Reflector_26: -7170482239502613541
+      SPR_Reflector_27: -8132085469458294269
+      SPR_Reflector_28: 8142410344949224653
+      SPR_Reflector_29: -5227319147970149284
+      SPR_Reflector_3: -8714869672893295296
+      SPR_Reflector_30: -7814656655690856080
+      SPR_Reflector_31: 1906113948291034654
+      SPR_Reflector_32: 6369365226329536431
+      SPR_Reflector_33: 5374500126860079829
+      SPR_Reflector_34: 3135113812955942564
+      SPR_Reflector_35: -878748255520110322
+      SPR_Reflector_36: -5607615254650403208
+      SPR_Reflector_37: 4285721541041753966
+      SPR_Reflector_38: -4977878715151862622
+      SPR_Reflector_39: 8291668714553683013
+      SPR_Reflector_4: -4059692396422087488
+      SPR_Reflector_40: -8467234179238479336
+      SPR_Reflector_41: 1621827673251922343
+      SPR_Reflector_42: 6505818722553093743
+      SPR_Reflector_43: 6025110147910885630
+      SPR_Reflector_44: 2918182281729301651
+      SPR_Reflector_45: -2159968346226494796
+      SPR_Reflector_46: -6915309825842771552
+      SPR_Reflector_47: 8269406790959896918
+      SPR_Reflector_48: 5006490650043864929
+      SPR_Reflector_49: -8918305552359884032
+      SPR_Reflector_5: 7011817808034269749
+      SPR_Reflector_50: 3708478547129406917
+      SPR_Reflector_51: 6668486352505408198
+      SPR_Reflector_52: 111903682090746776
+      SPR_Reflector_53: -1517410971047158436
+      SPR_Reflector_54: 1123239098234121170
+      SPR_Reflector_55: -4806776163271558696
+      SPR_Reflector_56: 7566211337137456261
+      SPR_Reflector_57: 6305647750558051766
+      SPR_Reflector_58: 5437477651741197045
+      SPR_Reflector_59: 4230857156592456281
+      SPR_Reflector_6: -7076529555683925151
+      SPR_Reflector_60: -3695681559852593927
+      SPR_Reflector_61: -105732530671956200
+      SPR_Reflector_62: 7941192188050387638
+      SPR_Reflector_63: -40027121805651806
+      SPR_Reflector_64: -833398832848069889
+      SPR_Reflector_65: 9194113127788995465
+      SPR_Reflector_66: -1883105729763670398
+      SPR_Reflector_67: -3664146537468979502
+      SPR_Reflector_68: -4792783583745563907
+      SPR_Reflector_69: -1093507228679929941
+      SPR_Reflector_7: -1759563358458401543
+      SPR_Reflector_70: 3032092617142416160
+      SPR_Reflector_71: -983023422846416214
+      SPR_Reflector_72: -962039584952247344
+      SPR_Reflector_73: 8503493899018652104
+      SPR_Reflector_74: 3910352054312409080
+      SPR_Reflector_75: 3017762367848160369
+      SPR_Reflector_76: 8185511477407500988
+      SPR_Reflector_77: 5558110495676203442
+      SPR_Reflector_78: 4751663481423681210
+      SPR_Reflector_79: -1184310638522824889
+      SPR_Reflector_8: 85036944692171662
+      SPR_Reflector_80: -8591586865742674615
+      SPR_Reflector_81: 4735029867956839052
+      SPR_Reflector_82: -2843503692361866659
+      SPR_Reflector_83: 1564247933665426951
+      SPR_Reflector_84: -6400713792784970015
+      SPR_Reflector_85: 5339332752603612288
+      SPR_Reflector_86: -3502113629772241279
+      SPR_Reflector_87: 1908484269931047715
+      SPR_Reflector_88: -549744624883884937
+      SPR_Reflector_89: -6572646591940556899
+      SPR_Reflector_9: -8062472630104268107
+      SPR_Reflector_90: 4497012557346545695
+      SPR_Reflector_91: -4297824265280259178
+      SPR_Reflector_92: 7777218462511283569
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

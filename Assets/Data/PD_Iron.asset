@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   productType: 0
   color: {r: 0, g: 0.8792124, b: 1, a: 1}
+  sprite: {fileID: 21300000, guid: d352aa1d5b7a5b34496a8e8a2a372cdb, type: 3}
   mass: 2
   radius: 0.25
   restitution: 0

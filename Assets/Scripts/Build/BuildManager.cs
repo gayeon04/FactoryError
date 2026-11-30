@@ -1,8 +1,9 @@
 
+using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using System;
 
 // deviceData 선택, ghost 생성, 마우스 위치 추적, 설치 가능 여부 검사, 실제 장치 생성
 
@@ -139,33 +140,69 @@ public class BuildManager : MonoBehaviour
 
     private void CreateGhost()
     {
-        // 미리보기용 오브젝트는 직접 생성
-        // 실제 장치 스크립트는 포함하지 않음
-        ghost = new GameObject("DeviceGhost");
+        GameObject prefab = selectedData.prefab;
 
         SpriteRenderer sourceRenderer =
-            selectedData.prefab
-                .GetComponent<SpriteRenderer>();
+            prefab.GetComponentInChildren<SpriteRenderer>(true);
 
-        ghostRenderer =
-            ghost.AddComponent<SpriteRenderer>();
+        if (sourceRenderer == null)
+        {
+            UnityEngine.Debug.LogError("SpriteRenderer를 찾을 수 없습니다.");
+            return;
+        }
+
+        // 물리 영역을 담당하는 부모
+        ghost = new GameObject("DeviceGhost");
+        ghost.transform.localScale = prefab.transform.localScale;
+
+        // Visual 생성
+        GameObject visual = new GameObject("Visual");
+        visual.transform.SetParent(ghost.transform, false);
+
+        // 원본 SpriteRenderer의 상대 Transform 복사
+        if (sourceRenderer.transform != prefab.transform)
+        {
+            visual.transform.localPosition =
+                sourceRenderer.transform.localPosition;
+
+            visual.transform.localRotation =
+                sourceRenderer.transform.localRotation;
+
+            visual.transform.localScale =
+                sourceRenderer.transform.localScale;
+        }
+
+        // SpriteRenderer 설정
+        ghostRenderer = visual.AddComponent<SpriteRenderer>();
 
         ghostRenderer.sprite = sourceRenderer.sprite;
-        ghostRenderer.color =
-            new Color(0f, 1f, 0f, 0.4f);
+        ghostRenderer.material = sourceRenderer.sharedMaterial;
+
+        ghostRenderer.flipX = sourceRenderer.flipX;
+        ghostRenderer.flipY = sourceRenderer.flipY;
+
+        ghostRenderer.drawMode = sourceRenderer.drawMode;
+
+        if (sourceRenderer.drawMode != SpriteDrawMode.Simple)
+            ghostRenderer.size = sourceRenderer.size;
+
+        ghostRenderer.sortingLayerID =
+            sourceRenderer.sortingLayerID;
 
         ghostRenderer.sortingOrder = 20;
 
-        ghost.transform.localScale =
-            selectedData.prefab.transform.localScale;
+        ghostRenderer.color =
+            new Color(0f, 1f, 0f, 0.4f);
 
+        // 물리 영역 복사
         PhysicsBox sourceBox =
-            selectedData.prefab.GetComponent<PhysicsBox>();
+            prefab.GetComponent<PhysicsBox>();
 
         if (sourceBox != null)
         {
             ghostBox = ghost.AddComponent<PhysicsBox>();
             ghostBox.size = sourceBox.size;
+            ghostBox.restitution = sourceBox.restitution;
         }
     }
 
@@ -239,7 +276,7 @@ public class BuildManager : MonoBehaviour
         else
         {
             SpriteRenderer sr =
-                target.GetComponent<SpriteRenderer>();
+                GetComponentInChildren<SpriteRenderer>();
 
             extent = sr != null
                 ? (Vector2)sr.bounds.extents
@@ -271,7 +308,7 @@ public class BuildManager : MonoBehaviour
 
         // 자석 등 비물리 장치를 포함한 배치 검사
         SpriteRenderer targetSprite =
-            target.GetComponent<SpriteRenderer>();
+            target.GetComponentInChildren<SpriteRenderer>();
 
         foreach (PlacedDevice device in placedDevices)
         {
@@ -286,7 +323,7 @@ public class BuildManager : MonoBehaviour
                 continue;
 
             SpriteRenderer otherSprite =
-                device.GetComponent<SpriteRenderer>();
+                device.GetComponentInChildren<SpriteRenderer>();
 
             if (targetSprite != null &&
                 otherSprite != null &&
@@ -396,7 +433,7 @@ public class BuildManager : MonoBehaviour
             else
             {
                 SpriteRenderer sr =
-                    device.GetComponent<SpriteRenderer>();
+                    device.GetComponentInChildren<SpriteRenderer>();
 
                 if (sr == null ||
                     !sr.bounds.Contains(position))
@@ -410,7 +447,7 @@ public class BuildManager : MonoBehaviour
 
             OnDeviceSelected?.Invoke(selectedDevice);
 
-            Debug.Log(
+            UnityEngine.Debug.Log(
                 "Selected: " +
                 selectedDevice.Data.deviceName
             );

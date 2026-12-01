@@ -252,6 +252,7 @@ public class PhysicsWorld : MonoBehaviour
                 );
             }
         }
+        ResolveBodyCollisions();
     }
         
     private void ApplyContactDevices(
@@ -367,5 +368,64 @@ public class PhysicsWorld : MonoBehaviour
         }
     }
 
+    private void ResolveBodyCollisions()
+    {
+        for (int i = 0; i < bodies.Count; i++)
+        {
+            PhysicsBody a = bodies[i];
 
+            if (a == null || !a.isActiveAndEnabled)
+                continue;
+
+            for (int j = i + 1; j < bodies.Count; j++)
+            {
+                PhysicsBody b = bodies[j];
+
+                if (b == null || !b.isActiveAndEnabled)
+                    continue;
+
+                CollisionInfo collision =
+                    CollisionDetector.CircleCircle(a, b);
+
+                if (!collision.isColliding)
+                    continue;
+
+                // 추가 1. 충돌 직전 상대 속도
+                Vector2 relativeVelocity =
+                    b.velocity - a.velocity;
+
+                float impactSpeed = Mathf.Max(
+                    0f,
+                    -Vector2.Dot(
+                        relativeVelocity,
+                        collision.normal
+                    )
+                );
+
+                // 추가 2. 충돌 횟수
+                CollisionCount++;
+
+                // 추가 3. 양쪽 Product 파손 검사
+                if (impactSpeed > 0f)
+                {
+                    if (a.TryGetComponent<Product>(
+                        out Product productA))
+                    {
+                        productA.CheckDamage(impactSpeed);
+                    }
+
+                    if (b.TryGetComponent<Product>(
+                        out Product productB))
+                    {
+                        productB.CheckDamage(impactSpeed);
+                    }
+                }
+
+                // 충격량 적용 및 위치 보정
+                CollisionResolver.ResolveCircleCircle(
+                    a, b, collision
+                );
+            }
+        }
+    }
 }

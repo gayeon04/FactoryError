@@ -135,4 +135,36 @@ public static class CollisionDetector
             Mathf.Abs(Vector2.Dot(box.AxisY, axis));
     }
 
+    public static CollisionInfo CircleCircle(
+    PhysicsBody a, PhysicsBody b)
+    {
+        Vector2 centerA = a.transform.position;
+        Vector2 centerB = b.transform.position;
+
+        Vector2 delta = centerB - centerA;
+
+        float distanceSqr = delta.sqrMagnitude;
+        float radiusSum = a.radius + b.radius;
+
+        // 1. 충돌하지 않은 경우
+        if (distanceSqr > radiusSum * radiusSum)
+            return new CollisionInfo();
+
+        float distance = Mathf.Sqrt(distanceSqr);
+
+        // 2. 충돌 법선 계산
+        Vector2 normal = distance > 0.00001f
+            ? delta / distance
+            : Vector2.right;
+
+        // 3. 충돌 정보 반환
+        return new CollisionInfo
+        {
+            isColliding = true,
+            normal = normal,
+            contactPoint = centerA + normal * a.radius,
+            penetration = radiusSum - distance
+        };
+    }
+
 }
